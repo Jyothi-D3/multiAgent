@@ -1,0 +1,35 @@
+remote: error: GH013: Repository rule violations found for refs/heads/main.        
+remote: 
+remote: - GITHUB PUSH PROTECTION        
+remote:   —————————————————————————————————————————        
+remote:     Resolve the following violations before pushing again        
+remote: 
+remote:     - Push cannot contain secrets        
+remote: 
+remote:             
+remote:      (?) Learn how to resolve a blocked push        
+remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push        
+remote:             
+remote:             
+remote:       —— OpenRouter API Key ————————————————————————————————        
+remote:        locations:        
+remote:          - commit: 79a686de8e5478fcfacbd0ad8344871931ebb70b        
+remote:            path: .env.example:3        
+remote:             
+remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+remote:        https://github.com/Jyothi-D3/Recruitment-Agent/security/secret-scanning/unblock-secret/3GVNbhJBNRC09re0i9eWpq1d6W5        
+remote:             
+remote:             
+remote:       —— OpenRouter API Key ————————————————————————————————        
+remote:        locations:        
+remote:          - commit: 79a686de8e5478fcfacbd0ad8344871931ebb70b        
+remote:            path: .env.example:8        
+remote:             
+remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+remote:        https://github.com/Jyothi-D3/Recruitment-Agent/security/secret-scanning/unblock-secret/3GVNbhkL4fSgJlBaaPyRb9b2mY3        
+remote:             
+remote: 
+remote: 
+To https://github.com/Jyothi-D3/Recruitment-Agent.git
+ ! [remote rejected] main -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/Jyothi-D3/Recruitment-Agent.git'

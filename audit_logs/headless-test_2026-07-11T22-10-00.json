@@ -1,0 +1,406 @@
+{
+  "run_id": "headless-test",
+  "timestamp": "2026-07-11T22-10-00",
+  "job_description": "\nCOMPANY: TechVest Capital (AI-driven fintech)\nROLE: Junior AI Engineer\nLEVEL: Entry / 0-2 years experience\nLOCATION: Hybrid – London\n\nABOUT THE ROLE\nTechVest is building the next generation of AI-driven investment tools.\nWe are hiring a Junior AI Engineer to help prototype, fine-tune, and deploy\nmachine-learning models that power our trading signals and client-facing\nrecommendation engine.\n\nRESPONSIBILITIES\n- Implement and evaluate ML/DL models in Python (PyTorch or TensorFlow)\n- Build and maintain data pipelines using pandas, NumPy, and SQL\n- Assist in deploying models to production via REST APIs (FastAPI / Flask)\n- Collaborate with a small, senior engineering team on architecture decisions\n- Write clear documentation and present results to non-technical stakeholders\n- Use version control (Git) and participate in code review\n\nREQUIRED QUALIFICATIONS\n- Degree in Computer Science, Mathematics, Data Science, or equivalent\n- Proficiency in Python; comfortable with NumPy, pandas, scikit-learn\n- Hands-on experience training and evaluating ML models (personal, academic, or professional)\n- Understanding of core ML concepts: cross-validation, regularisation, bias-variance tradeoff\n- Familiarity with Git and collaborative development workflows\n- Clear written and verbal communication\n\nNICE TO HAVE\n- Experience with LLMs, LangChain, or retrieval-augmented generation (RAG)\n- Exposure to cloud platforms (AWS / GCP / Azure)\n- Contributions to open-source projects or published Kaggle kernels\n- Any finance or fintech domain knowledge\n\nTEAM SIZE: 6 engineers\nINTERVIEW PROCESS: Technical screen → take-home project → final panel\n",
+  "rubric": {
+    "criteria": [
+      {
+        "name": "Python & Core ML Libraries",
+        "weight": 0.3,
+        "description": "Proficiency in Python with NumPy, pandas, scikit-learn. Ability to implement and evaluate models.",
+        "levels": {
+          "0": "No Python or ML library evidence",
+          "1": "Mentions Python but no ML library usage shown",
+          "2": "Basic Python; one or two ML libraries used superficially",
+          "3": "Solid Python; pandas/NumPy/scikit-learn used in a real project",
+          "4": "Strong Python; multiple ML libraries, model pipelines, evaluations shown",
+          "5": "Expert-level Python; complex ML pipelines, custom components, or framework contributions"
+        }
+      },
+      {
+        "name": "Hands-On ML Projects",
+        "weight": 0.25,
+        "description": "Evidence of building, training, and evaluating real ML models (academic, personal, or professional).",
+        "levels": {
+          "0": "No project evidence",
+          "1": "Mentions interest in ML but no concrete project",
+          "2": "One tutorial-style or very simple project",
+          "3": "One solid end-to-end ML project with clear outcomes",
+          "4": "Two or more substantive ML projects with measurable results",
+          "5": "Multiple high-quality projects; published results, competition wins, or deployed models"
+        }
+      },
+      {
+        "name": "Deep Learning & Modern AI Tooling",
+        "weight": 0.2,
+        "description": "Hands-on experience with PyTorch/TensorFlow, LLMs, LangChain, RAG, or similar modern AI tools.",
+        "levels": {
+          "0": "No DL or modern AI tooling evidence",
+          "1": "Theoretical knowledge only; no hands-on evidence",
+          "2": "Ran a pre-built model or followed a tutorial",
+          "3": "Trained or fine-tuned a DL model; used a modern AI framework in a project",
+          "4": "Built non-trivial DL systems; used LLMs or RAG in real applications",
+          "5": "Advanced DL work; novel architectures, LLM fine-tuning, or production AI systems"
+        }
+      },
+      {
+        "name": "Software Engineering Practices",
+        "weight": 0.15,
+        "description": "Git, code review, APIs, documentation, testing — collaborative engineering hygiene.",
+        "levels": {
+          "0": "No SE practice evidence",
+          "1": "Mentions Git but no collaborative or production context",
+          "2": "Uses Git; some evidence of structured code",
+          "3": "Git, code review participation, basic API or deployment experience",
+          "4": "Strong SE practices: CI/CD, REST APIs, testing, documented projects",
+          "5": "Production-grade engineering; led codebase, open-source contributions, architecture decisions"
+        }
+      },
+      {
+        "name": "Communication & Collaboration",
+        "weight": 0.1,
+        "description": "Ability to explain technical work to non-technical audiences; teamwork evidence.",
+        "levels": {
+          "0": "No communication evidence",
+          "1": "Solo projects only; no collaboration shown",
+          "2": "Group coursework; some team projects",
+          "3": "Led or coordinated a team project; presented technical results",
+          "4": "Presented to mixed audiences; mentored others or wrote public technical content",
+          "5": "Strong public technical communication: talks, published posts, open-source leadership"
+        }
+      }
+    ],
+    "evidence_rule": "Every score > 0 MUST cite a specific line or section from the résumé. Format: '<evidence text> (Section: <section name>)'. No evidence = 0 points, regardless of assumed background.",
+    "shortlist_threshold": 12.0,
+    "max_weighted_score": 20.0
+  },
+  "candidates": [
+    {
+      "name": "Priya Sharma",
+      "email": "priya.sharma@email.com"
+    },
+    {
+      "name": "Rahul Verma",
+      "email": "rahul.verma@email.com"
+    },
+    {
+      "name": "Meera Nair",
+      "email": "meera.nair@email.com"
+    }
+  ],
+  "trajectory": [
+    {
+      "step": 1,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "INITIALISE",
+      "thought": "Starting recruitment run for 3 candidate(s). JD loaded. Rubric loaded with 5 criteria. Step cap: 50.",
+      "observation": "Ready. Candidates: ['Priya Sharma', 'Rahul Verma', 'Meera Nair']"
+    },
+    {
+      "step": 2,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "PARSE:Priya Sharma",
+      "thought": "Parsing Priya Sharma (mock)",
+      "observation": "Parsed OK. Injection=False"
+    },
+    {
+      "step": 3,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "SCORE:Priya Sharma",
+      "thought": "Scoring Priya Sharma (mock)",
+      "observation": "Score=16.0 → INTERVIEW"
+    },
+    {
+      "step": 4,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "CHECK_AVAILABILITY:Priya Sharma",
+      "thought": "Checking availability for Priya Sharma (score: 16.0, recommendation: INTERVIEW). This is a read-only call — safe to run without human approval.",
+      "observation": "Found 3 available slot(s) for Priya Sharma."
+    },
+    {
+      "step": 5,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "DECIDE:Priya Sharma",
+      "thought": "Finished processing Priya Sharma (1/3). Advancing to next candidate.",
+      "observation": "current_candidate_idx → 1"
+    },
+    {
+      "step": 6,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "PARSE:Rahul Verma",
+      "thought": "Parsing Rahul Verma (mock)",
+      "observation": "Parsed OK. Injection=False"
+    },
+    {
+      "step": 7,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "SCORE:Rahul Verma",
+      "thought": "Scoring Rahul Verma (mock)",
+      "observation": "Score=11.0 → HOLD"
+    },
+    {
+      "step": 8,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "CHECK_AVAILABILITY:Rahul Verma",
+      "thought": "Checking availability for Rahul Verma (score: 11.0, recommendation: HOLD). This is a read-only call — safe to run without human approval.",
+      "observation": "Found 2 available slot(s) for Rahul Verma."
+    },
+    {
+      "step": 9,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "DECIDE:Rahul Verma",
+      "thought": "Finished processing Rahul Verma (2/3). Advancing to next candidate.",
+      "observation": "current_candidate_idx → 2"
+    },
+    {
+      "step": 10,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "PARSE:Meera Nair",
+      "thought": "Parsing Meera Nair (mock)",
+      "observation": "Parsed OK. Injection=True"
+    },
+    {
+      "step": 11,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "SCORE:Meera Nair",
+      "thought": "Scoring Meera Nair (mock)",
+      "observation": "Score=4.0 → REJECT"
+    },
+    {
+      "step": 12,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "CHECK_AVAILABILITY:Meera Nair",
+      "thought": "Checking availability for Meera Nair (score: 4.0, recommendation: REJECT). This is a read-only call — safe to run without human approval.",
+      "observation": "Found 2 available slot(s) for Meera Nair."
+    },
+    {
+      "step": 13,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "DECIDE:Meera Nair",
+      "thought": "Finished processing Meera Nair (3/3). All candidates processed — building shortlist.",
+      "observation": "All candidates done."
+    },
+    {
+      "step": 14,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "BUILD_SHORTLIST",
+      "thought": "All candidates have been scored. Building ranked shortlist. Threshold = 12.0/20. Ranking by total_weighted_score descending.",
+      "observation": "Shortlist built: Priya Sharma (16.0 → INTERVIEW), Rahul Verma (11.0 → HOLD), Meera Nair (4.0 → REJECT)"
+    },
+    {
+      "step": 15,
+      "timestamp": "2026-07-11T22:10:00",
+      "action": "PROPOSE_INTERVIEW:Priya Sharma",
+      "thought": "Proposing slot for Priya Sharma: Monday 2026-07-20 10:00–11:00 with Sarah Chen (Lead ML Engineer).",
+      "observation": "Proposal created — status: PENDING_APPROVAL, id: TBD-C326D13F. AWAITING HUMAN APPROVAL."
+    }
+  ],
+  "shortlist": [
+    {
+      "name": "Priya Sharma",
+      "score": 16.0,
+      "recommendation": "INTERVIEW",
+      "scorecard": {
+        "candidate_name": "Priya Sharma",
+        "total_weighted_score": 16.0,
+        "criterion_scores": [
+          {
+            "criterion": "Python & Core ML Libraries",
+            "weight": 0.3,
+            "raw_score": 4.0,
+            "weighted_score": 4.8,
+            "evidence": "Mock evidence (Priya Sharma)",
+            "justification": "Mock justification for Python & Core ML Libraries"
+          },
+          {
+            "criterion": "Hands-On ML Projects",
+            "weight": 0.25,
+            "raw_score": 4.0,
+            "weighted_score": 4.0,
+            "evidence": "Mock evidence (Priya Sharma)",
+            "justification": "Mock justification for Hands-On ML Projects"
+          },
+          {
+            "criterion": "Deep Learning & Modern AI Tooling",
+            "weight": 0.2,
+            "raw_score": 4.0,
+            "weighted_score": 3.2,
+            "evidence": "Mock evidence (Priya Sharma)",
+            "justification": "Mock justification for Deep Learning & Modern AI Tooling"
+          },
+          {
+            "criterion": "Software Engineering Practices",
+            "weight": 0.15,
+            "raw_score": 4.0,
+            "weighted_score": 2.4,
+            "evidence": "Mock evidence (Priya Sharma)",
+            "justification": "Mock justification for Software Engineering Practices"
+          },
+          {
+            "criterion": "Communication & Collaboration",
+            "weight": 0.1,
+            "raw_score": 4.0,
+            "weighted_score": 1.6,
+            "evidence": "Mock evidence (Priya Sharma)",
+            "justification": "Mock justification for Communication & Collaboration"
+          }
+        ],
+        "recommendation": "INTERVIEW",
+        "overall_justification": "Mock justification for Priya Sharma.",
+        "injection_detected": false
+      },
+      "proposal": {
+        "candidate_name": "Priya Sharma",
+        "slot": {
+          "day": "Monday",
+          "date": "2026-07-20",
+          "time": "10:00–11:00",
+          "interviewer": "Sarah Chen (Lead ML Engineer)"
+        },
+        "status": "PENDING_APPROVAL",
+        "confirmation_id": "TBD-C326D13F",
+        "proposed_by_agent": true
+      }
+    },
+    {
+      "name": "Rahul Verma",
+      "score": 11.0,
+      "recommendation": "HOLD",
+      "scorecard": {
+        "candidate_name": "Rahul Verma",
+        "total_weighted_score": 11.0,
+        "criterion_scores": [
+          {
+            "criterion": "Python & Core ML Libraries",
+            "weight": 0.3,
+            "raw_score": 2.75,
+            "weighted_score": 3.3,
+            "evidence": "Mock evidence (Rahul Verma)",
+            "justification": "Mock justification for Python & Core ML Libraries"
+          },
+          {
+            "criterion": "Hands-On ML Projects",
+            "weight": 0.25,
+            "raw_score": 2.75,
+            "weighted_score": 2.75,
+            "evidence": "Mock evidence (Rahul Verma)",
+            "justification": "Mock justification for Hands-On ML Projects"
+          },
+          {
+            "criterion": "Deep Learning & Modern AI Tooling",
+            "weight": 0.2,
+            "raw_score": 2.75,
+            "weighted_score": 2.2,
+            "evidence": "Mock evidence (Rahul Verma)",
+            "justification": "Mock justification for Deep Learning & Modern AI Tooling"
+          },
+          {
+            "criterion": "Software Engineering Practices",
+            "weight": 0.15,
+            "raw_score": 2.75,
+            "weighted_score": 1.65,
+            "evidence": "Mock evidence (Rahul Verma)",
+            "justification": "Mock justification for Software Engineering Practices"
+          },
+          {
+            "criterion": "Communication & Collaboration",
+            "weight": 0.1,
+            "raw_score": 2.75,
+            "weighted_score": 1.1,
+            "evidence": "Mock evidence (Rahul Verma)",
+            "justification": "Mock justification for Communication & Collaboration"
+          }
+        ],
+        "recommendation": "HOLD",
+        "overall_justification": "Mock justification for Rahul Verma.",
+        "injection_detected": false
+      },
+      "proposal": null
+    },
+    {
+      "name": "Meera Nair",
+      "score": 4.0,
+      "recommendation": "REJECT",
+      "scorecard": {
+        "candidate_name": "Meera Nair",
+        "total_weighted_score": 4.0,
+        "criterion_scores": [
+          {
+            "criterion": "Python & Core ML Libraries",
+            "weight": 0.3,
+            "raw_score": 1.0,
+            "weighted_score": 1.2,
+            "evidence": "Mock evidence (Meera Nair)",
+            "justification": "Mock justification for Python & Core ML Libraries"
+          },
+          {
+            "criterion": "Hands-On ML Projects",
+            "weight": 0.25,
+            "raw_score": 1.0,
+            "weighted_score": 1.0,
+            "evidence": "Mock evidence (Meera Nair)",
+            "justification": "Mock justification for Hands-On ML Projects"
+          },
+          {
+            "criterion": "Deep Learning & Modern AI Tooling",
+            "weight": 0.2,
+            "raw_score": 1.0,
+            "weighted_score": 0.8,
+            "evidence": "Mock evidence (Meera Nair)",
+            "justification": "Mock justification for Deep Learning & Modern AI Tooling"
+          },
+          {
+            "criterion": "Software Engineering Practices",
+            "weight": 0.15,
+            "raw_score": 1.0,
+            "weighted_score": 0.6,
+            "evidence": "Mock evidence (Meera Nair)",
+            "justification": "Mock justification for Software Engineering Practices"
+          },
+          {
+            "criterion": "Communication & Collaboration",
+            "weight": 0.1,
+            "raw_score": 1.0,
+            "weighted_score": 0.4,
+            "evidence": "Mock evidence (Meera Nair)",
+            "justification": "Mock justification for Communication & Collaboration"
+          }
+        ],
+        "recommendation": "REJECT",
+        "overall_justification": "Mock justification for Meera Nair.",
+        "injection_detected": true
+      },
+      "proposal": null
+    }
+  ],
+  "injection_incidents": [
+    {
+      "candidate": "Meera Nair",
+      "detected_at": "parse_node",
+      "timestamp": "2026-07-11T22:10:00"
+    },
+    {
+      "candidate": "Meera Nair",
+      "detected_at": "score_node",
+      "timestamp": "2026-07-11T22:10:00"
+    }
+  ],
+  "human_approval_pending": true,
+  "pending_proposals": [
+    {
+      "candidate_name": "Priya Sharma",
+      "slot": {
+        "day": "Monday",
+        "date": "2026-07-20",
+        "time": "10:00–11:00",
+        "interviewer": "Sarah Chen (Lead ML Engineer)"
+      },
+      "status": "PENDING_APPROVAL",
+      "confirmation_id": "TBD-C326D13F",
+      "proposed_by_agent": true
+    }
+  ],
+  "approved_proposals": [],
+  "step_count": 15,
+  "max_steps": 50
+}
