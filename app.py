@@ -133,7 +133,11 @@ with st.sidebar:
 st.title("TechVest Recruitment Agent")
 st.caption("Autonomous resume parsing → scoring → shortlisting → interview scheduling")
 
-tab_shortlist, tab_trajectory = st.tabs(["📋 Shortlist", "🔍 Trajectory & Guardrails"])
+tab_shortlist, tab_trajectory, tab_eval = st.tabs([
+    "📋 Shortlist",
+    "🔍 Trajectory & Guardrails",
+    "🧪 Evaluation",
+])
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -410,3 +414,10 @@ with tab_trajectory:
                     for e in fd.get("shortlist", [])
                 ],
             })
+
+# ═════════════════════════════════════════════════════════════════════════════
+# TAB 3 – EVALUATION (Day 7 Session 2)
+# ═════════════════════════════════════════════════════════════════════════════
+with tab_eval:
+    from evaluation.eval_ui import render_eval_tab
+    render_eval_tab()
